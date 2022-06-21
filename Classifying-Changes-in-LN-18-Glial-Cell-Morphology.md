@@ -2,6 +2,8 @@
 # Abstract
 
 ![figure6 2](https://user-images.githubusercontent.com/60353781/174912286-ffe98081-4042-4fda-bf60-b1b64548aa07.jpg)
+<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
+
 
 In cell-based research, the process of visually monitoring cells generates large image datasets that need to be evaluated for quantifiable information in order to track the effectiveness of treatments in vitro. With the traditional, end-point assay-based approach being error-prone, and existing computational approaches being complex, we tested existing machine learning frameworks to find methods that are relatively simple, yet powerful enough to accomplish the goal of analyzing cell microscopy data. This paper details the machine learning pipeline for pixel-based classification and object-based classification. 
 
