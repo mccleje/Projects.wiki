@@ -6,15 +6,11 @@ In response to the challenges faced during the pandemic, we have developed the C
 * to alert them to whatever actions are needed to address their symptoms
 * to keep public health officials informed on their population through a provider dashboard
 
-<br>
-
-![Provider Dashboard]()
-<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
 
 <p align="center">
-<img alt="Digital Wellness Nurse. Clink the image to watch the video demonstration" src="https://user-images.githubusercontent.com/60353781/174903587-020c8d6d-fd55-4c1b-9142-92cbf344086c.png"  style="width:100%">
+<img alt="Population-Level Health Monitoring Using the Provider Dashboard" src="https://user-images.githubusercontent.com/60353781/174903587-020c8d6d-fd55-4c1b-9142-92cbf344086c.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
+<figcaption align = "center"><b>Population-Level Health Monitoring Using the Provider Dashboard</b></figcaption>
 </p>
 
