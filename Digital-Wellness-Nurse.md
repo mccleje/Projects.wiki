@@ -6,9 +6,11 @@ These studies indicate that engagement (communication) is an important factor in
 
 The spread of COVID-19 has exacerbated these gaps in care, creating a negative cycle in which more people need access to healthcare, putting more stress on the healthcare workers and the resources available, leading to the failure of the healthcare system in the community and eventually the decline in health of the residents.
 
-<div align="center">
-  <a href="https://clemson.app.box.com/v/dwn-interview">
-</div>
+
+<iframe
+src="https://clemson.app.box.com/v/dwn-interview" width="750* height="1334"
+frameborder="O" allowfullscreen webkitallowfullscreen
+msallowfullscreen></iframe>
 
 
 Given the challenges of an overtaxed healthcare system, our focus has been to develop solutions that make patient engagement more efficient and effective without adding stress to the healthcare worker and system. Specifically, we have developed the Digital Wellness Nurse, a patient engagement platform consisting of two components: an mHealth app used by patients to assist them in managing their health and a web-based dashboard used by providers to monitor and engage their patients at the population and precision level.
