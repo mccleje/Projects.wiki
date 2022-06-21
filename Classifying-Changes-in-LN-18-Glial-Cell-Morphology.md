@@ -2,11 +2,10 @@
 # Abstract
 
 <p align="center">
-<a href="https://clemson.box.com/v/dwnfollowupinterview" target="_blank">
-<img width="360" alt="Classification Pipeline" src="https://user-images.githubusercontent.com/60353781/174911307-93abc210-ccb7-4fc5-864f-3aed3a17e635.jpg"  style="width:100%">
+![Cell Classification Pipeline](https://user-images.githubusercontent.com/60353781/174912056-b6109788-6381-4c57-83cc-4a0394f8ca4b.jpg)
 </a>
 <br>
-<figcaption align = "center"><b>Classification Pipeline</b></figcaption>
+<figcaption align = "center"><b>Cell Classification Pipeline</b></figcaption>
 </p>
 
 <br>
