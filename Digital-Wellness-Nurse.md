@@ -22,8 +22,10 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 Given the challenges of an overtaxed healthcare system, our focus has been to develop solutions that make patient engagement more efficient and effective without adding stress to the healthcare worker and system. Specifically, we have developed the Digital Wellness Nurse, a patient engagement platform consisting of two components: an mHealth app used by patients to assist them in managing their health and a web-based dashboard used by providers to monitor and engage their patients at the population and precision level.
 
 
+### How it works
 
 
+![howitworks](https://user-images.githubusercontent.com/60353781/174902787-6728a9ba-3b72-4918-9957-f39a4adfa32f.png)
 
 
 
