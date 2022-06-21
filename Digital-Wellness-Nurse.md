@@ -30,6 +30,11 @@ Given the challenges of an overtaxed healthcare system, our focus has been to de
 ![howitworks](https://user-images.githubusercontent.com/60353781/174902787-6728a9ba-3b72-4918-9957-f39a4adfa32f.png)
 
 
+# Funding
+**Commercialization of a Digital Health Application (Digital Wellness Nurse)**
+PIs: Jordon Gilmore, Co-PIs: **Jerome McClendon**
+_South Carolina Research Authority _
+$7,000(2021)
 
 
 # References
