@@ -11,3 +11,4 @@ Dr. McClendon is also the co-founder of [Machine and Human Interaction](https://
 
 # Projects
 1. [Digital Wellness Nurse](https://github.com/mccleje/Projects/wiki/Digital-Wellness-Nurse)
+2. [COVID Wellness Bot](https://github.com/mccleje/Projects/wiki/COVID-Wellness-Bot)
