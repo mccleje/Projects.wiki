@@ -13,5 +13,6 @@ To train our model , we used the SGD optimizer with a learning rate of 0.1, batc
 PIs: Matthias Schmid, Co-PIs: **Jerome McClendon**, Venkat Krovi, Yunyi Jia, Bing Li
 <br>
 _Samsung Electronics America, Inc and Department of Commerce, South Carolina_
+<br>
 $292,285 (2019)
 
