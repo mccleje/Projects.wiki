@@ -13,6 +13,8 @@ frameborder="0"
 allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
 allowfullscreen></iframe>
 
+
+
 Given the challenges of an overtaxed healthcare system, our focus has been to develop solutions that make patient engagement more efficient and effective without adding stress to the healthcare worker and system. Specifically, we have developed the Digital Wellness Nurse, a patient engagement platform consisting of two components: an mHealth app used by patients to assist them in managing their health and a web-based dashboard used by providers to monitor and engage their patients at the population and precision level.
 
 
