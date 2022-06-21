@@ -8,7 +8,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 
 <figure>
 <a href="https://clemson.box.com/v/dwnfollowupinterview" target="_blank">
-<img width="360" alt="Digital Wellness Nurse. Clink the image to watch the video" src="https://user-images.githubusercontent.com/60353781/174899763-0b22a502-3936-46ea-a407-7d7226397771.png">
+<img width="360" alt="Digital Wellness Nurse. Clink the image to watch the video" src="https://user-images.githubusercontent.com/60353781/174899763-0b22a502-3936-46ea-a407-7d7226397771.png"  style="width:100%">
 </a>
 <figcaption align = "center"><b>Fig.1 - 4K Mountains Wallpaper</b></figcaption>
 </figure>
