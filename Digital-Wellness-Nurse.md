@@ -33,7 +33,7 @@ Given the challenges of an overtaxed healthcare system, our focus has been to de
 # Funding
 **Commercialization of a Digital Health Application (Digital Wellness Nurse)**
 PIs: Jordon Gilmore, Co-PIs: **Jerome McClendon**
-_South Carolina Research Authority _
+_South Carolina Research Authority_
 $7,000(2021)
 
 
