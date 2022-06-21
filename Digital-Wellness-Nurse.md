@@ -1,3 +1,5 @@
+# Healthcare Challenges
+
 Past research has shown a relationship between the quality-of-care patients receive and their health outcome based on the amount time they spend with a healthcare professional [3]. A study conducted by the National Bureau of Economic Research focused on the effect between the hospital readmission risk and the amount of time a healthcare provider spent with patients during home health visits. These researchers found that when providers’ visits are longer than typical, the risk of readmission reduces by approximately 8 percent for every extra minute spent [1].
 
 When the provider was an RN, the risk of readmission was reduced by approximately 13 percent for every extra minute. The results from this study emphasize that the time spent with the patient is the most important factor influencing the risk of hospital readmission.
@@ -6,7 +8,7 @@ These studies indicate that engagement (communication) is an important factor in
 
 The spread of COVID-19 has exacerbated these gaps in care, creating a negative cycle in which more people need access to healthcare, putting more stress on the healthcare workers and the resources available, leading to the failure of the healthcare system in the community and eventually the decline in health of the residents.
 
-<br>
+# Solution
 
 <p align="center">
 <a href="https://clemson.box.com/v/dwnfollowupinterview" target="_blank">
@@ -22,7 +24,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 Given the challenges of an overtaxed healthcare system, our focus has been to develop solutions that make patient engagement more efficient and effective without adding stress to the healthcare worker and system. Specifically, we have developed the Digital Wellness Nurse, a patient engagement platform consisting of two components: an mHealth app used by patients to assist them in managing their health and a web-based dashboard used by providers to monitor and engage their patients at the population and precision level.
 
 
-### How it works
+# How it works
 
 
 ![howitworks](https://user-images.githubusercontent.com/60353781/174902787-6728a9ba-3b72-4918-9957-f39a4adfa32f.png)
