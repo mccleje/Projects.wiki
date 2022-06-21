@@ -8,8 +8,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 
 
 
-
-<img width="250" alt="splashlogo" src="https://user-images.githubusercontent.com/60353781/174898667-4035d1bb-8e4c-484d-9095-52b9fadbcd75.png">
+<img width="360" alt="splashmov" src="https://user-images.githubusercontent.com/60353781/174898786-40c458d3-6e74-44a8-9505-aab30d077781.png">
 
 
 
