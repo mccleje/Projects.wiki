@@ -6,7 +6,11 @@ These studies indicate that engagement (communication) is an important factor in
 
 The spread of COVID-19 has exacerbated these gaps in care, creating a negative cycle in which more people need access to healthcare, putting more stress on the healthcare workers and the resources available, leading to the failure of the healthcare system in the community and eventually the decline in health of the residents.
 
-<img width="479" alt="Screen Shot 2022-06-21 at 4 49 10 PM" src="https://user-images.githubusercontent.com/60353781/174898594-88d8c109-fd36-41fa-9c95-62dbe57852e9.png">
+
+
+
+<img width="250" alt="splashlogo" src="https://user-images.githubusercontent.com/60353781/174898667-4035d1bb-8e4c-484d-9095-52b9fadbcd75.png">
+
 
 
 
