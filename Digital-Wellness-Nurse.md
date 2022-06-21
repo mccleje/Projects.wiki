@@ -8,10 +8,8 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 
 
 
-<figure>
 [![Everything Is AWESOME](https://user-images.githubusercontent.com/60353781/174898918-d00be615-ab29-431a-ac38-7ef15c6d8a2f.png)]
-<figcaption align = "center"><b>Fig.1 - 4K Mountains Wallpaper</b></figcaption>
-</figure>
+
 
 
 
