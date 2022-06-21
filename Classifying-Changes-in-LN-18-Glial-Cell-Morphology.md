@@ -3,10 +3,10 @@
 
 <br>
 <p align="center">
-<img alt="Population-Level Health Monitoring Using the Provider Dashboard" src="https://user-images.githubusercontent.com/60353781/174912286-ffe98081-4042-4fda-bf60-b1b64548aa07.jpg"  style="width:100%">
+<img alt="Cell Classification Pipeline" src="https://user-images.githubusercontent.com/60353781/174912286-ffe98081-4042-4fda-bf60-b1b64548aa07.jpg"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Population-Level Health Monitoring Using the Provider Dashboard</b></figcaption>
+<figcaption align = "center"><b>Cell Classification Pipeline</b></figcaption>
 </p>
 
 In cell-based research, the process of visually monitoring cells generates large image datasets that need to be evaluated for quantifiable information in order to track the effectiveness of treatments in vitro. With the traditional, end-point assay-based approach being error-prone, and existing computational approaches being complex, we tested existing machine learning frameworks to find methods that are relatively simple, yet powerful enough to accomplish the goal of analyzing cell microscopy data. This paper details the machine learning pipeline for pixel-based classification and object-based classification. 
