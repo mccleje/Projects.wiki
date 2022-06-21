@@ -20,7 +20,7 @@ We are currently using the COVID Wellness Bot to determine the degree to which v
 The purpose of this work is to influence treatment priorities and to streamline COVID-19 testing and quarantine protocols for large patient populations managed by nurse-staffed centers. Consistent testing and treatment protocols for all patients is important; however, close attention should be paid to those with a higher potential for negative outcomes or increased exposure of others. Giving health care providers quantifiable information that helps screen patients for increased risks will enable more efficient use of the limited personnel and resources at these nurse-managed centers. The following aims are proposed to facilitate the development of this functionality:  A1) Determine the degree to which viral load is correlated with the incidence and severity of COVID-19 symptoms and A2) Establish risk profiles for symptom severity via relationship between viral load, health history (pre-existing conditions), and self-reported symptom tracking data.
 
 # Funding
-Evaluation of Viral Load as a Predictor of COVID-19 Symptom Severity
+**Evaluation of Viral Load as a Predictor of COVID-19 Symptom Severity**
 PIs: Jordon Gilmore, Co-PIs: **Jerome McClendon**, Nancy Meehan, Caitlin Kickham
 CUSHR COVID LAUNCH Seed Grant Program
 $25,000(2021)
