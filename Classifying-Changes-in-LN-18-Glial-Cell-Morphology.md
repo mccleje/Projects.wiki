@@ -1,8 +1,15 @@
 
 # Abstract
 
-![figure6 2](https://user-images.githubusercontent.com/60353781/174911307-93abc210-ccb7-4fc5-864f-3aed3a17e635.jpg)
+<p align="center">
+<a href="https://clemson.box.com/v/dwnfollowupinterview" target="_blank">
+<img width="360" alt="Classification Pipeline" src="https://user-images.githubusercontent.com/60353781/174911307-93abc210-ccb7-4fc5-864f-3aed3a17e635.jpg"  style="width:100%">
+</a>
+<br>
+<figcaption align = "center"><b>Classification Pipeline</b></figcaption>
+</p>
 
+<br>
 
 In cell-based research, the process of visually monitoring cells generates large image datasets that need to be evaluated for quantifiable information in order to track the effectiveness of treatments in vitro. With the traditional, end-point assay-based approach being error-prone, and existing computational approaches being complex, we tested existing machine learning frameworks to find methods that are relatively simple, yet powerful enough to accomplish the goal of analyzing cell microscopy data. This paper details the machine learning pipeline for pixel-based classification and object-based classification. 
 
