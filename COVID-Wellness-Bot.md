@@ -8,5 +8,13 @@ In response to the challenges faced during the pandemic, we have developed the C
 
 <br>
 
-![Provider Dashboard](https://user-images.githubusercontent.com/60353781/174903587-020c8d6d-fd55-4c1b-9142-92cbf344086c.png)
+![Provider Dashboard]()
 <figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
+
+<p align="center">
+<img alt="Digital Wellness Nurse. Clink the image to watch the video demonstration" src="https://user-images.githubusercontent.com/60353781/174903587-020c8d6d-fd55-4c1b-9142-92cbf344086c.png"  style="width:100%">
+</a>
+<br>
+<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
+</p>
+
