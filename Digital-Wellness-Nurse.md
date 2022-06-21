@@ -13,7 +13,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 <img width="360" alt="Digital Wellness Nurse. Clink the image to watch the video demonstration" src="https://user-images.githubusercontent.com/60353781/174899763-0b22a502-3936-46ea-a407-7d7226397771.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Clink the image to watch the video demonstratio</b></figcaption>
+<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
 </p>
 
 <br>
