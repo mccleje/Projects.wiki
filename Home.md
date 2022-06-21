@@ -1,6 +1,6 @@
 # BIO
 
-![biopicsmaller](https://user-images.githubusercontent.com/60353781/174841592-7d05d708-4485-4982-a4be-eecae620f586.png)
+![Picture of Dr. Jerome L. McClendon](https://user-images.githubusercontent.com/60353781/174841592-7d05d708-4485-4982-a4be-eecae620f586.png)
 
 
 Dr. Jerome L. McClendon is a Research Assistant Professor at Clemson University. His appointment is currently in the Department of Automotive Engineering, but in the past he was a Postdoctoral Researcher in the School of Computing at Clemson University.  Dr. McClendon’s research efforts lie at the intersection of Artificial Intelligence and Human Centered Computing. Specifically, his research is focused on the design, implementation and evaluation of intelligent computing systems that mimic human behavior in the following four areas of interest: 1) healthcare, 2) robotic and autonomous systems, 3) learning, and 4) decision making. His aim is to use systems with intelligent capabilities to assist experts from various domains in becoming more effective and efficient professionals. 
