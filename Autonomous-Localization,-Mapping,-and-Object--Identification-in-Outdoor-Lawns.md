@@ -6,10 +6,10 @@ autonomous mobile robot platform within the use case of lawn mowing.
 
 <br>
 <p align="center">
-<img alt="Semantic Segmentation Pipeline" src="https://user-images.githubusercontent.com/60353781/174913775-658b7a4e-12d3-4ad5-a95b-71e90d8c9a42.png"  style="width:100%">
+<img alt="Semantic Segmentation Pipeline" src="https://user-images.githubusercontent.com/60353781/174913775-658b7a4e-12d3-4ad5-a95b-71e90d8c9a42.png">
 </a>
 <br>
-<figcaption align = "center"><b>Cell Classification Pipeline</b></figcaption>
+<figcaption align = "center"><b>Semantic Segmentation Pipeline</b></figcaption>
 </p>
 
 One objective of project is to implement computer vision methods that successfully determine traversable areas and aid in navigating the environment while avoiding obstacles. This approach involved pixel mapping the terrain to ensure the autonomous lawn mower remained on the grass and did not stray onto a sidewalk or run into people or objects on the lawn. Since our task required producing an accurate prediction of the semantic class that a pixel belonged to, we chose semantic segmentation as an analogous high-level vision problem. However, rather than segmenting the background and foreground, we use a multi-class semantic segmentation approach. 
