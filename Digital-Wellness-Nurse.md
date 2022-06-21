@@ -8,10 +8,10 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 
 
 
-[![Everything Is AWESOME](
-<img width="360" alt="splashmov" src="https://user-images.githubusercontent.com/60353781/174899224-a6ad4b88-80d1-4121-b6a6-d9da247c6c11.png">
-)]
-
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank">
+<img width="360" alt="splashmov" src="https://user-images.githubusercontent.com/60353781/174899763-0b22a502-3936-46ea-a407-7d7226397771.png">
+</a>
 
 
 
