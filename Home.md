@@ -10,3 +10,4 @@ Dr. McClendon dissertation investigated the use of conversational agents in trai
 Dr. McClendon is also the co-founder of [Machine and Human Interaction](https://mahi-labs.com)
 
 # Projects
+1. [Digital Wellness Nurse](https://github.com/mccleje/Projects/wiki/Digital-Wellness-Nurse)
