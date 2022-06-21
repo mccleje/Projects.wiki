@@ -8,3 +8,5 @@ Dr. Jerome L. McClendon is a Research Assistant Professor at Clemson University.
 Dr. McClendon dissertation investigated the use of conversational agents in training nurses on interview techniques for pediatric patients. Aspects of this research in addition to other health care research have been published in conference proceedings. His aim is to use systems with intelligent capabilities to assist health professionals in becoming more effective and efficient in their delivery of health services.
 
 Dr. McClendon is also the co-founder of [Machine and Human Interaction](https://mahi-labs.com)
+
+# Projects
