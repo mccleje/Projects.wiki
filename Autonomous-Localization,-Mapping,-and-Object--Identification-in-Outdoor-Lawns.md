@@ -6,7 +6,7 @@ autonomous mobile robot platform within the use case of lawn mowing.
 
 <br>
 <p align="center">
-<img alt="Semantic Segmentation Pipeline" src="https://user-images.githubusercontent.com/60353781/174913775-658b7a4e-12d3-4ad5-a95b-71e90d8c9a42.png">
+<img alt="Semantic Segmentation Pipeline" src="https://user-images.githubusercontent.com/60353781/174915020-8612137c-029a-4ae4-b072-63b11d75cd1b.png">
 </a>
 <br>
 <figcaption align = "center"><b>Semantic Segmentation Pipeline</b></figcaption>
