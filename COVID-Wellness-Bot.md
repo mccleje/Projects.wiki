@@ -6,6 +6,7 @@ In response to the challenges faced during the pandemic, we have developed the C
 * to alert them to whatever actions are needed to address their symptoms
 * to keep public health officials informed on their population through a provider dashboard
 
+<br>
 
 ![Provider Dashboard](https://user-images.githubusercontent.com/60353781/174903587-020c8d6d-fd55-4c1b-9142-92cbf344086c.png)
 <figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
