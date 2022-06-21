@@ -2,7 +2,6 @@
 # Abstract
 
 <p align="center">
-![figure6 2](https://user-images.githubusercontent.com/60353781/174912286-ffe98081-4042-4fda-bf60-b1b64548aa07.jpg)
 <figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
 </p>
 
