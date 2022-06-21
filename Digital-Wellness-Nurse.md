@@ -8,7 +8,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 
 
 <iframe
-src="https://clemson.app.box.com/v/dwn-interview" width="750* height="1334"
+src="https://clemson.app.box.com/v/dwn-interview" width="750" height="1334"
 frameborder="O" allowfullscreen webkitallowfullscreen
 msallowfullscreen></iframe>
 
