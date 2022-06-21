@@ -2,9 +2,7 @@
 # Abstract
 
 <p align="center">
-![Cell Classification Pipeline](https://user-images.githubusercontent.com/60353781/174912199-9f26fab0-939b-4721-b26a-03869d7bf0d2.jpg)
-<br>
-<figcaption align = "center"><b>Cell Classification Pipeline</b></figcaption>
+![figure6 2](https://user-images.githubusercontent.com/60353781/174912286-ffe98081-4042-4fda-bf60-b1b64548aa07.jpg)
 </p>
 
 <br>
