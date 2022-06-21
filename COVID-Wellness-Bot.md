@@ -29,8 +29,11 @@ The purpose of this work is to influence treatment priorities and to streamline 
 
 # Funding
 **Evaluation of Viral Load as a Predictor of COVID-19 Symptom Severity**
+<br>
 PIs: Jordon Gilmore, Co-PIs: **Jerome McClendon**, Nancy Meehan, Caitlin Kickham
-CUSHR COVID LAUNCH Seed Grant Program
+<br>
+_CUSHR COVID LAUNCH Seed Grant Program_
+<br>
 $25,000(2021)
 
 
