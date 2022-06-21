@@ -22,7 +22,6 @@ The purpose of this work is to influence treatment priorities and to streamline 
 <p align="center">
 <a href="https://clemson.app.box.com/file/955349716407?v=dwn-interview" target="_blank">
 <img width="215" alt="COVID Wellness BOT. Clink the image to watch the video demonstration" src="https://user-images.githubusercontent.com/60353781/174906537-891da9d4-e2ef-40e6-a48f-1dccc5f92eda.png">
-"  style="width:100%">
 </a>
 <br>
 <figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
