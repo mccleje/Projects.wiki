@@ -13,3 +13,4 @@ Dr. McClendon is also the co-founder of [Machine and Human Interaction](https://
 1. [Digital Wellness Nurse](https://github.com/mccleje/Projects/wiki/Digital-Wellness-Nurse)
 2. [COVID Wellness Bot](https://github.com/mccleje/Projects/wiki/COVID-Wellness-Bot)
 3. [MBA Business Case: Digital Wellness Nurse for Opioid Abuse Intervention](https://github.com/mccleje/Projects/wiki/MBA-Case-Study:-Digital-Wellness-Nurse-for-Opioid-Abuse-Intervention)
+4. [Classifying Changes in LN 18 Glial Cell Morphology](https://github.com/mccleje/Projects/wiki/Classifying-Changes-in-LN-18-Glial-Cell-Morphology)
