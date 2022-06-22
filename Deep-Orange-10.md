@@ -14,10 +14,10 @@ More specifically, Deep Orange 10  developed, validated, and integrated the algo
 
 <p align="center">
 <a href="https://clemson.box.com/v/do10lanekeeping" target="_blank">
-<alt="Autonomous Driving" src="https://user-images.githubusercontent.com/60353781/174926125-eefc317f-8242-43ed-9529-118b99281e22.png"  style="width:100%">
+<img alt="Deep Orange 10" src="https://user-images.githubusercontent.com/60353781/174926902-ac1e822f-601a-48a8-87bc-c7b5a22a0454.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Autonomous Driving</b></figcaption>
+<figcaption align = "center"><b>Deep Orange 10</b></figcaption>
 </p>
 
 <br>
