@@ -1,7 +1,7 @@
 # Abstract
 
 <p align="center">
-<img width="494" alt="CARD Pipeline" src="https://user-images.githubusercontent.com/60353781/174933423-cb99939f-565f-47f4-b2c7-4e4f3c7a77b9.png"  style="width:100%">
+<img width="988" alt="CARD Pipeline" src="https://user-images.githubusercontent.com/60353781/174933423-cb99939f-565f-47f4-b2c7-4e4f3c7a77b9.png"  style="width:100%">
 </a>
 <br>
 <figcaption align = "center"><b>CARD Pipeline</b></figcaption>
