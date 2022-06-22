@@ -25,4 +25,5 @@ More specifically, Deep Orange 10  developed, validated, and integrated the algo
 
 More specifically, Deep Orange 10 developed, validated, and integrated the algorithms for autonomous parking, lane following and intersection handling, speech and gesture control algorithms,  detecting the onset of passengers feeling motion sickness using a wearable device, and a mobile application that interfaced with the vehicle’s internal and external displays. 
 
+[Deep Orange 10 Companion App](https://cuicardeeporange.com/wp-content/uploads/2018/03/4_Comfort-2.png)
 
