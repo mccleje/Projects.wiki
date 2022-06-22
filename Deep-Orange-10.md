@@ -47,7 +47,7 @@ More specifically, Deep Orange 10 developed, validated, and integrated the algor
 # Funding
 **Deep Orange 10: AutonoME**
 <br>
-PIs: Pierluigi Pisu, Co-PIs: Jerome McClendon, Chris Pardeis , Johnell Brooks, David Schmueser
+PIs: Pierluigi Pisu, Co-PIs: **Jerome McClendon**, Chris Pardeis , Johnell Brooks, David Schmueser
 <br>
 _Ford Motor Company, other Private Industry Sponsors and the State of South Carolina_
 <br>
