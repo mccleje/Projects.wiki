@@ -1,14 +1,13 @@
 # Abstract
 
 <p align="center">
-<img width="1503" alt="CARD Pipeline" src="https://user-images.githubusercontent.com/60353781/174933423-cb99939f-565f-47f4-b2c7-4e4f3c7a77b9.png"  style="width:100%">
+<img width="494" alt="CARD Pipeline" src="https://user-images.githubusercontent.com/60353781/174933423-cb99939f-565f-47f4-b2c7-4e4f3c7a77b9.png"  style="width:100%">
 </a>
 <br>
 <figcaption align = "center"><b>CARD Pipeline</b></figcaption>
 </p>
 
 <br>
-
 
 Prehospitalization documentation is a challenging task and prone to loss of information, as paramedics operate under disruptive environments requiring their constant attention to the patients. The aim of this study is to develop a mobile platform for hands-free prehospitalization documentation to assist first responders in operational medical environments by aggregating all existing solutions for noise resiliency and domain adaptation.
 
