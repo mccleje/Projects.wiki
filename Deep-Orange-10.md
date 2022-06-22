@@ -35,4 +35,14 @@ More specifically, Deep Orange 10 developed, validated, and integrated the algor
 
 <br>
 
+<p align="center">
+<img width="495" alt="Deep Orange 10 Companion App" src="https://user-images.githubusercontent.com/60353781/174929722-00db1a53-9483-47be-a125-3b40178c1d04.png"  style="width:100%">
+</a>
+<br>
+<figcaption align = "center"><b>Deep Orange 10 Companion App</b></figcaption>
+</p>
+
+<br>
+
+
 
