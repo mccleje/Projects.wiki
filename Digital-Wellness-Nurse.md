@@ -11,7 +11,7 @@ The spread of COVID-19 has exacerbated these gaps in care, creating a negative c
 # Solution
 
 <p align="center">
-<a href="https://clemson.box.com/v/dwnfollowupinterview" target="_blank">
+<a href="https://drive.google.com/file/d/1MJ5AG2YHjCgREIYdskjosM7OsELrDfIi/view?usp=sharing" target="_blank">
 <img width="360" alt="Digital Wellness Nurse. Clink the image to watch the video demonstration" src="https://user-images.githubusercontent.com/60353781/174899763-0b22a502-3936-46ea-a407-7d7226397771.png"  style="width:100%">
 </a>
 <br>
