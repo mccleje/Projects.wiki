@@ -15,4 +15,4 @@ Dr. McClendon is also the co-founder of [Machine and Human Interaction](https://
 3. [MBA Business Case: Digital Wellness Nurse for Opioid Abuse Intervention](https://github.com/mccleje/Projects/wiki/MBA-Case-Study:-Digital-Wellness-Nurse-for-Opioid-Abuse-Intervention)
 4. [Classifying Changes in LN 18 Glial Cell Morphology](https://github.com/mccleje/Projects/wiki/Classifying-Changes-in-LN-18-Glial-Cell-Morphology)
 5. [Deep Orange 10](https://github.com/mccleje/Projects/wiki/Deep-Orange-10)
-6. 
+6. [Autonomous Localization, Mapping, and Object Identification in Outdoor Lawns ](https://github.com/mccleje/Projects/wiki/Autonomous-Localization,-Mapping,-and-Object--Identification-in-Outdoor-Lawns)
