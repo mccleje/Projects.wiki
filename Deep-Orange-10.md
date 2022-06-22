@@ -2,7 +2,7 @@
 <img width="1503" alt="Deep Orange 10" src="https://user-images.githubusercontent.com/60353781/174925626-7eec1ccd-a76b-499a-b4ed-3b84731cfddb.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
+<figcaption align = "center"><b>Deep Orange 10</b></figcaption>
 </p>
 
 <br>
