@@ -19,7 +19,7 @@ Woo, M., Mishra, P., Lin, J., Kar, S., Deas, N., Linduff, C., Niu, S., Yang, Y.,
 # Abstract
 
 <p align="center">
-<img width="329" alt="Field Mobile Platform" src="https://user-images.githubusercontent.com/60353781/174933274-aabc3295-4a18-4dc4-87c3-d238906620d4.png"  style="width:100%">
+<img width="658" alt="Field Mobile Platform" src="https://user-images.githubusercontent.com/60353781/174933274-aabc3295-4a18-4dc4-87c3-d238906620d4.png"  style="width:100%">
 </a>
 <br>
 <figcaption align = "center"><b>Field Mobile Platform</b></figcaption>
