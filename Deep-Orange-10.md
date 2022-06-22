@@ -17,7 +17,7 @@ More specifically, Deep Orange 10  developed, validated, and integrated the algo
 <img alt="Autonomous Driving" src="https://user-images.githubusercontent.com/60353781/174926902-ac1e822f-601a-48a8-87bc-c7b5a22a0454.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Autonomous Driving</b></figcaption>
+<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
 </p>
 
 <br>
@@ -30,7 +30,7 @@ More specifically, Deep Orange 10 developed, validated, and integrated the algor
 <img alt="Human Machine Interface" src="https://user-images.githubusercontent.com/60353781/174928879-7ffb7e09-bfcb-4c85-bf91-b06c9e15cca5.png"  style="width:100%">
 </a>
 <br>
-<figcaption align = "center"><b>Human Machine Interface</b></figcaption>
+<figcaption align = "center"><b>Clink the image to watch the video demonstration</b></figcaption>
 </p>
 
 <br>
